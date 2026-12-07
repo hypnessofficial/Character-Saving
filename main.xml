@@ -1,0 +1,3 @@
+<mod name="Loadout Characters" author="Hypness" version="1.0.3">
+  <AssetUpdates provider="github" id="hypnessofficial/Character-Saving" branch="main" version="1.0.3" version_file="$ModPath$version.txt" use_local_dir="true" use_local_path="true" priority="10"/>
+</mod>

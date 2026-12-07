@@ -10,6 +10,10 @@ If another player is using your first choice, the mod checks up to four preferen
 2. Place the mod folder inside `PAYDAY 2/mods/`. The `mod.txt` file should be directly inside the mod folder, for example at `PAYDAY 2/mods/Character Saving/mod.txt`.
 3. Restart PAYDAY 2.
 
+## Automatic updates
+
+Install [BeardLib](https://modworkshop.net/mod/14924) to receive update prompts in the main menu. The updater follows the `main` branch on GitHub and records the installed revision in a local `version.txt` file. Install this version once to enable update checks. Git clones are updated through Git.
+
 ## Usage
 
 1. Select a loadout profile in your inventory.
