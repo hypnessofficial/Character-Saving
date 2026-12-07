@@ -109,6 +109,9 @@ function LC:apply(peer_id, character)
     if not self:valid(character, false) then return false end
     if peer:character() == character then return true end
     peer:set_character(character)
+    if phase == "briefing" and peer == s:local_peer() then
+        MenuCallbackHandler:_update_outfit_information()
+    end
     local outfit = peer:profile("outfit_string")
     local scene = managers.menu_scene
     if phase == "lobby" and outfit and outfit ~= "" and scene and scene._lobby_characters and alive(scene._lobby_characters[peer_id]) then
